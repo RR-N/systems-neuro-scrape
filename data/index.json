@@ -3,10 +3,10 @@
   "group": "systems-neuroscience",
   "group_email": "systems-neuroscience@googlegroups.com",
   "group_url": "https://groups.google.com/g/systems-neuroscience",
-  "scraped_at": "2026-12-04T06:13:50Z",
+  "scraped_at": "2026-12-05T14:35:47Z",
   "topics_reported_by_google": 2831,
   "topics_in_file": 2832,
-  "topics_pending_bodies": 1154,
+  "topics_pending_bodies": 1151,
   "complete": false
  },
  "months": [
@@ -722,7 +722,7 @@
    "month": "2026-11",
    "file": "messages-2026-11.json",
    "topics": 22,
-   "topics_pending_bodies": 5
+   "topics_pending_bodies": 2
   },
   {
    "month": "2026-12",
