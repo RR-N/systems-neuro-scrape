@@ -2,8 +2,8 @@
  "meta": {
   "group": "systems-neuroscience",
   "month": "2026-12",
-  "topics": 12,
-  "topics_pending_bodies": 0
+  "topics": 18,
+  "topics_pending_bodies": 3
  },
  "topics": [
   {
@@ -329,6 +329,132 @@
      "body_text": "Dear all,\nApologies for cross-posting.\nA brief reminder that only a few days remain before the abstract submission deadline (15 December) for the Slow Variables in Nervous Systems (SVNS) symposium, which will take place on 3 February 2027 at the Paris Brain Institute.\nWe welcome contributions from both experimental and theoretical researchers interested in how slow processes shape nervous system function and dynamics.\nRegistration is free, and abstracts can be submitted for both short talks and poster presentations.\nRegistration, abstract submission and further information:\nhttps://sites.google.com/view/svns-conference\nPlease feel free to circulate this announcement among interested colleagues.\nBest wishes,\nThe SVNS organising team"
     }
    ]
+  },
+  {
+   "id": "CA3ZQrct6DQ",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/CA3ZQrct6DQ",
+   "title": "DUCOG 2027 – Wired minds, physical worlds: embodied cognition across digital and material cultures",
+   "snippet": "Dear All, We are pleased to announce the XVIII. Dubrovnik Conference on Cognitive Science devoted to",
+   "created": "2026-12-11T23:28:33Z",
+   "created_ts": 1797031713,
+   "last_activity": "2026-12-20T22:30:42Z",
+   "last_activity_ts": 1797805842,
+   "num_messages": 1,
+   "authors": [
+    "DUCOG - Dubrovnik Conference on Cognitive Science"
+   ],
+   "messages": null
+  },
+  {
+   "id": "bkZqZw3ld2Y",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/bkZqZw3ld2Y",
+   "title": "Pre-doctoral Research Assistant",
+   "snippet": "Visual Neuroscience: Closed-loop VR and Neuropixels in Mice VisionCircuitsLab (Prof. Laura Busse) –",
+   "created": "2026-12-12T09:48:15Z",
+   "created_ts": 1797068895,
+   "last_activity": "2026-12-20T22:30:45Z",
+   "last_activity_ts": 1797805845,
+   "num_messages": 1,
+   "authors": [
+    "Laura Busse"
+   ],
+   "messages": [
+    {
+     "id": "-NocIBOoAQAJ",
+     "author": "Laura Busse",
+     "author_id": "107511095707581222513",
+     "created": "2026-12-12T09:48:15Z",
+     "created_ts": 1797068895,
+     "updated": "2026-12-20T22:30:45Z",
+     "title": "Pre-doctoral Research Assistant",
+     "body_html": "Visual Neuroscience: Closed-loop VR and Neuropixels in Mice\r<br>VisionCircuitsLab (Prof. Laura Busse) – Faculty of Biology, LMU Munich\r<br>\r<br>Are you finishing your Master’s and looking for hands-on research experience before starting a PhD?\r<br>We are seeking a pre-doctoral research assistant to help build a new closed-loop virtual reality setup for behaving mice. The position is remunerated at 65% TV-L E13, starts in Q2 of 2027 and is limited to 12 months.\r<br>\r<br>Project: Vision in motion\r<br>The VisionCircuitsLab at the LMU Faculty of Biology explores how context, internal state, and behavior shape early visual processing. Within this framework, the project investigates how the early visual system integrates information from self-motion with visual sensory input. The project will establish the hardware and software for a closed-loop virtual reality (VR) setup for behaving mice, and combine it with large-scale electrophysiological recordings.\r<br>\r<br>Your responsibilities:\r<br>- Building, maintaining, and troubleshooting experimental hardware and software, including soldering and wiring\r<br>- Integrating sensors, microcontrollers, and other hardware components into behavioral and electrophysiology setups\r<br>- Developing and implementing experimental control in Bonsai-Rx and Python\r<br>- Designing and 3D printing custom parts for experimental setups and implants\r<br>- Training mice in behavioral tasks, implementing chronic Neuropixels implants\r<br>\r<br>What we offer:\r<br>- Hands-on training in mouse handling and behavioral training, hardware and software development for behavioral experiments, Bonsai-Rx, and Neuropixels recordings\r<br>- Close supervision and support from PhD students and postdocs in a collaborative, international team\r<br>- Research experience in a systems neuroscience lab as preparation for a PhD, and the opportunity to contribute to publications\r<br>\r<br>What we expect from you:\r<br>- A completed Master’s degree in neuroscience, biology, physics, engineering, computer science, or a related field\r<br>- Some programming experience, ideally in Python\r<br>- Interest in hardware, electronics, and technical troubleshooting; hands-on experience (e.g., microcontrollers, soldering, CAD or 3D printing) is a plus\r<br>- Willingness to work with mice; prior experience with animal work is welcome but not required\r<br>- Good command of English\r<br>\r<br>How to apply: Please send a short motivation letter, your CV, and your possible starting date as a single\r<br>PDF to <a href data-email-masked rel=\"nofollow\">EMAIL_REDACTED</a>, with the subject line “Pre-doc VR application”, by Dec 31 2026.",
+     "body_text": "Visual Neuroscience: Closed-loop VR and Neuropixels in Mice\nVisionCircuitsLab (Prof. Laura Busse) – Faculty of Biology, LMU Munich\n\nAre you finishing your Master’s and looking for hands-on research experience before starting a PhD?\nWe are seeking a pre-doctoral research assistant to help build a new closed-loop virtual reality setup for behaving mice. The position is remunerated at 65% TV-L E13, starts in Q2 of 2027 and is limited to 12 months.\n\nProject: Vision in motion\nThe VisionCircuitsLab at the LMU Faculty of Biology explores how context, internal state, and behavior shape early visual processing. Within this framework, the project investigates how the early visual system integrates information from self-motion with visual sensory input. The project will establish the hardware and software for a closed-loop virtual reality (VR) setup for behaving mice, and combine it with large-scale electrophysiological recordings.\n\nYour responsibilities:\n- Building, maintaining, and troubleshooting experimental hardware and software, including soldering and wiring\n- Integrating sensors, microcontrollers, and other hardware components into behavioral and electrophysiology setups\n- Developing and implementing experimental control in Bonsai-Rx and Python\n- Designing and 3D printing custom parts for experimental setups and implants\n- Training mice in behavioral tasks, implementing chronic Neuropixels implants\n\nWhat we offer:\n- Hands-on training in mouse handling and behavioral training, hardware and software development for behavioral experiments, Bonsai-Rx, and Neuropixels recordings\n- Close supervision and support from PhD students and postdocs in a collaborative, international team\n- Research experience in a systems neuroscience lab as preparation for a PhD, and the opportunity to contribute to publications\n\nWhat we expect from you:\n- A completed Master’s degree in neuroscience, biology, physics, engineering, computer science, or a related field\n- Some programming experience, ideally in Python\n- Interest in hardware, electronics, and technical troubleshooting; hands-on experience (e.g., microcontrollers, soldering, CAD or 3D printing) is a plus\n- Willingness to work with mice; prior experience with animal work is welcome but not required\n- Good command of English\n\nHow to apply: Please send a short motivation letter, your CV, and your possible starting date as a single\nPDF to EMAIL_REDACTED, with the subject line “Pre-doc VR application”, by Dec 31 2026."
+    }
+   ]
+  },
+  {
+   "id": "nwrIAHq7J4w",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/nwrIAHq7J4w",
+   "title": "Fully-funded Neuroscience PhD program at Champalimaud Foundation",
+   "snippet": "Greetings, Applications are now open for the International Neuroscience Doctoral Programme (INDP) at",
+   "created": "2026-12-14T10:12:54Z",
+   "created_ts": 1797243174,
+   "last_activity": "2026-12-20T22:30:43Z",
+   "last_activity_ts": 1797805843,
+   "num_messages": 1,
+   "authors": [
+    "I. Memming Park"
+   ],
+   "messages": null
+  },
+  {
+   "id": "gWVcmdwVbR0",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/gWVcmdwVbR0",
+   "title": "Master 2 Computational Neuroscience at the University of Lyon",
+   "snippet": "Dear colleagues, Applications are now open for non-EU students for the Master 2 in Computational",
+   "created": "2026-12-15T14:19:09Z",
+   "created_ts": 1797344349,
+   "last_activity": "2026-12-20T22:30:43Z",
+   "last_activity_ts": 1797805843,
+   "num_messages": 1,
+   "authors": [
+    "Matteo di Volo"
+   ],
+   "messages": [
+    {
+     "id": "SFSSsBKoAQAJ",
+     "author": "Matteo di Volo",
+     "author_id": "117866366033552589177",
+     "created": "2026-12-15T14:19:09Z",
+     "created_ts": 1797344349,
+     "updated": "2026-12-20T22:30:43Z",
+     "title": "Master 2 Computational Neuroscience at the University of Lyon",
+     "body_html": "<div dir=\"ltr\"><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\">Dear colleagues,</p><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\">Applications are now open for non-EU students for the <b>Master 2 in Computational Neuroscience </b>(CNS) at the University of Lyon, France.</p><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\">The CNS programme provides training in modern computational and analytical methods to study the brain, from the electrical activity of individual neurons to neural networks, interactions between brain regions, and cognition. Students learn about the principles of brain function through the application of statistics, signal processing, and computational modelling to real neuroscientific datasets. The programme places a strong emphasis on hands-on experience through research projects. The entire programme is taught in English.</p><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\"><strong style=\"box-sizing:border-box\">Scholarships: </strong>We offer scholarships specifically dedicated to this Master&#39;s programme. The call for applications is available <a href=\"https://neurograduate.univ-lyon1.fr/fellowships/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://neurograduate.univ-lyon1.fr/fellowships/&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw3qcHyaRS1Ji7-6s1cKJqjW\">here</a>, deadline January 22 2027.</p><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\"><strong style=\"box-sizing:border-box\">Application procedure: </strong>Applications for non-EU students must be submitted through the Études en France (EEF) <a href=\"https://www.campusfrance.org/en/application-etudes-en-france-procedure\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://www.campusfrance.org/en/application-etudes-en-france-procedure&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw2ttCkkdL2p51tkGiY_t-1Z\">platform</a>. The procedure and application deadlines vary depending on the country of residence. Deadlines are generally in early 2027, so applicants should check the specific calendar for their country on the .</p><div style=\"color:rgb(0,0,0);font-family:Helvetica;font-size:12px\"><span style=\"color:rgb(13,13,13);white-space:pre-line\">While our </span><a href=\"https://masterneuro.univ-lyon1.fr/m2-cns/\" style=\"white-space:pre-line\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://masterneuro.univ-lyon1.fr/m2-cns/&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw23Ec13pltYfYcuK2byUOV1\">website</a><span style=\"color:rgb(13,13,13);white-space:pre-line\"> is currently under maintenance, a detailed presentation of the Master&#39;s programme is available </span><a href=\"https://drive.google.com/file/d/1DdViJqE_EauxNRMgHxjl0h0Fpq1lUI3k/view\" style=\"white-space:pre-line\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://drive.google.com/file/d/1DdViJqE_EauxNRMgHxjl0h0Fpq1lUI3k/view&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw3YMf9ZFUYbdJJwQjNTZQ2d\">here</a><span style=\"color:rgb(13,13,13);white-space:pre-line\">:</span></div><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\">Best regards,</p><p style=\"font-family:Helvetica;font-size:12px;box-sizing:border-box;color:rgb(13,13,13);white-space:pre-line\">Matteo Di Volo</p><br style=\"color:rgb(0,0,0);font-family:Helvetica;font-size:12px\"><br style=\"color:rgb(0,0,0);font-family:Helvetica;font-size:12px\"><div style=\"color:rgb(0,0,0);font-family:Helvetica;font-size:12px\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div dir=\"auto\"><div>--------</div><div><b><br></b></div><div><b>Prof. Matteo Di Volo</b></div><div>University Claude Bernard  Lyon1</div><div><a href=\"https://matteodivolo.wordpress.com/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://matteodivolo.wordpress.com/&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw3V01HzceIjSkQYnAYkR-4b\">https://matteodivolo.wordpress.com/</a><br><br>Stem Cell and Brain Research institute INSERM <a href=\"https://sbri.fr/teams/neurobiology-of-executive-functions/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://sbri.fr/teams/neurobiology-of-executive-functions/&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw1aSNry4rmZA_cUU8F0u2lR\">https://sbri.fr/teams/neurobiology-of-executive-functions/</a></div><div><br></div><div>Master 2 Computational Neurosciences <a href=\"https://masterneuro.univ-lyon1.fr/m2-cns/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://masterneuro.univ-lyon1.fr/m2-cns/&amp;source=gmail&amp;ust=1797945737311000&amp;usg=AOvVaw23Ec13pltYfYcuK2byUOV1\">https://masterneuro.univ-lyon1.fr/m2-cns/</a></div></div></div></div></div></div></div></div></div></div></div></div>\r\n",
+     "body_text": "Dear colleagues,\nApplications are now open for non-EU students for the Master 2 in Computational Neuroscience (CNS) at the University of Lyon, France.\nThe CNS programme provides training in modern computational and analytical methods to study the brain, from the electrical activity of individual neurons to neural networks, interactions between brain regions, and cognition. Students learn about the principles of brain function through the application of statistics, signal processing, and computational modelling to real neuroscientific datasets. The programme places a strong emphasis on hands-on experience through research projects. The entire programme is taught in English.\nScholarships: We offer scholarships specifically dedicated to this Master's programme. The call for applications is available here, deadline January 22 2027.\nApplication procedure: Applications for non-EU students must be submitted through the Études en France (EEF) platform. The procedure and application deadlines vary depending on the country of residence. Deadlines are generally in early 2027, so applicants should check the specific calendar for their country on the .\nWhile our website is currently under maintenance, a detailed presentation of the Master's programme is available here:\nBest regards,\nMatteo Di Volo\n\n--------\n\nProf. Matteo Di Volo\nUniversity Claude Bernard  Lyon1\nhttps://matteodivolo.wordpress.com/\n\nStem Cell and Brain Research institute INSERM https://sbri.fr/teams/neurobiology-of-executive-functions/\n\nMaster 2 Computational Neurosciences https://masterneuro.univ-lyon1.fr/m2-cns/"
+    }
+   ]
+  },
+  {
+   "id": "lF2I857EJbw",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/lF2I857EJbw",
+   "title": "VI Transatlantic Behavioural Neuroscience School, Buenos Aires, Sept 16-27th 2027",
+   "snippet": "Hello! We are happy to announce the sixth edition of our Transatlantic Behavioural Neuroscience",
+   "created": "2026-12-16T16:56:57Z",
+   "created_ts": 1797440217,
+   "last_activity": "2026-12-20T22:30:45Z",
+   "last_activity_ts": 1797805845,
+   "num_messages": 1,
+   "authors": [
+    "Mateusz Kostecki"
+   ],
+   "messages": [
+    {
+     "id": "E654QROoAQAJ",
+     "author": "Mateusz Kostecki",
+     "author_id": "117597607659568543783",
+     "created": "2026-12-16T16:56:57Z",
+     "created_ts": 1797440217,
+     "updated": "2026-12-20T22:30:45Z",
+     "title": "VI Transatlantic Behavioural Neuroscience School, Buenos Aires, Sept 16-27th 2027",
+     "body_html": "<div dir=\"ltr\">\r\n<div>Hello!</div><div>\r\n<p>We are happy to announce the sixth edition of our <span>Transatlantic</span> \r\nBehavioural Neuroscience School that will be held Sept 16-27th in Buenos Aires, Argentina. </p>\r\n\r\n\r\n\r\n<p>We have one goal: to teach young researchers everything they need to \r\ndesign and build their own behavioural setups, conduct complex \r\nexperiments and analyze their data using open software and hardware.</p>\r\n<p>Our school is divided in five blocks:</p>\r\n\r\n\r\n\r\n<ul><li><strong>3D printing</strong>, where \r\nyou will have an opportunity to learn the theory necessary to take full \r\nadvantage of this technique and how to use Autodesk Fusion software to \r\ndesign elements of your behavioural setup</li><li><strong>Electronics and Arduino</strong>,\r\n that is intended to provide the skills necessary to understand the \r\ndesign of devices used in behavioural research; it will also teach how \r\nto build and program such devices -  among others, optogenetics laser \r\ncontrollers, automated doors, stimulus delivery systems and devices used\r\n for synchronizing data streams</li><li><strong>Bonsai</strong> module \r\nthat aims at teaching you how to use Bonsai to track your animals, \r\nconduct closed-loop experiments with Arduino and analyze your data</li><li><strong>Deeplabcut</strong> <strong>and machine learning</strong>,\r\n where you will gain an in-depth understanding of the DL tools used in \r\nbehavioural science and learn how to apply them to extract interesting \r\ninformation from your data</li><li><strong>Project</strong> is the \r\nmodule where you will apply all the knowledge gained during the course \r\nto build a 3D-printed setup for studying phototactic behaviour in \r\nDrosophila, conduct experiments and analyze the data</li></ul>\r\n\r\n\r\n\r\n<p>School will be also composed of a series of lectures by researchers \r\nstudying animal behaviour on different model systems and with different \r\napproaches.</p>\r\n\r\n\r\n\r\n<p>PhD students and early-stage researchers are especially encouraged to apply. <strong>We provide partial or full travel grants and fee waivers for participants who cannot cover the costs</strong>. Please find more info here \r\n- <a href=\"https://nenckiopenlab.org/tbns2027/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://nenckiopenlab.org/tbns2027/&amp;source=gmail&amp;ust=1797945734268000&amp;usg=AOvVaw0t_V0a3qMUuLCWaIPYu8EQ\">https://nenckiopenlab.org/tbns2027/</a>.</p><p><br></p><p>Best,</p><p>Mateusz Kostecki</p></div>\r\n\r\n<br></div>\r\n",
+     "body_text": "Hello!\n\nWe are happy to announce the sixth edition of our Transatlantic\nBehavioural Neuroscience School that will be held Sept 16-27th in Buenos Aires, Argentina.\n\nWe have one goal: to teach young researchers everything they need to\ndesign and build their own behavioural setups, conduct complex\nexperiments and analyze their data using open software and hardware.\n\nOur school is divided in five blocks:\n\n3D printing, where\nyou will have an opportunity to learn the theory necessary to take full\nadvantage of this technique and how to use Autodesk Fusion software to\ndesign elements of your behavioural setup\nElectronics and Arduino,\nthat is intended to provide the skills necessary to understand the\ndesign of devices used in behavioural research; it will also teach how\nto build and program such devices -  among others, optogenetics laser\ncontrollers, automated doors, stimulus delivery systems and devices used\nfor synchronizing data streams\nBonsai module\nthat aims at teaching you how to use Bonsai to track your animals,\nconduct closed-loop experiments with Arduino and analyze your data\nDeeplabcut and machine learning,\nwhere you will gain an in-depth understanding of the DL tools used in\nbehavioural science and learn how to apply them to extract interesting\ninformation from your data\nProject is the\nmodule where you will apply all the knowledge gained during the course\nto build a 3D-printed setup for studying phototactic behaviour in\nDrosophila, conduct experiments and analyze the data\n\nSchool will be also composed of a series of lectures by researchers\nstudying animal behaviour on different model systems and with different\napproaches.\n\nPhD students and early-stage researchers are especially encouraged to apply. We provide partial or full travel grants and fee waivers for participants who cannot cover the costs. Please find more info here\n- https://nenckiopenlab.org/tbns2027/.\n\nBest,\nMateusz Kostecki"
+    }
+   ]
+  },
+  {
+   "id": "SpDPxfHwH5c",
+   "url": "https://groups.google.com/g/systems-neuroscience/c/SpDPxfHwH5c",
+   "title": "Posting Princeton Lab Manager Job for Summer 2027",
+   "snippet": "Hello, The Princeton Social Neuroscience Lab is hiring a new full-time lab manager (starting 2027),",
+   "created": "2026-12-17T22:29:16Z",
+   "created_ts": 1797546556,
+   "last_activity": "2026-12-20T22:30:43Z",
+   "last_activity_ts": 1797805843,
+   "num_messages": 1,
+   "authors": [
+    "Amy B. Nguyen"
+   ],
+   "messages": null
   }
  ]
 }
