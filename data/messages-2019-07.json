@@ -3,7 +3,7 @@
   "group": "systems-neuroscience",
   "month": "2019-07",
   "topics": 23,
-  "topics_pending_bodies": 23
+  "topics_pending_bodies": 21
  },
  "topics": [
   {
@@ -335,7 +335,19 @@
    "authors": [
     "Roberto Bottini"
    ],
-   "messages": null
+   "messages": [
+    {
+     "id": "GCslstINFAAJ",
+     "author": "Roberto Bottini",
+     "author_id": "100676529658638486257",
+     "created": "2019-07-31T05:14:36Z",
+     "created_ts": 1564550076,
+     "updated": "2019-08-06T20:59:08Z",
+     "title": "Tenure track position @ CIMeC University of Trento Italy",
+     "body_html": "<div dir=\"ltr\">One senior researcher tenure track position in cognitive neuroscience <br>(Ricercatore tipo B)<br>Research effort required: the research activity will develop within the <br>themes characterizing the scientific disciplinary sector BIO/09 <br>(physiology; neurophysiology).<br>In particular, the research will focus on cognitive neuroscience, with <br>specific reference to the methods of neuroimaging/neurophysiology with a <br>multimodal approach.<br>These methods will be applied to the functional exploration of the human <br>central nervous system, also by means of computational analysis;<br>see <br><a href=\"https://www.unitn.it/en/ateneo/bando-dr-valcomp/59069/valutazione-comparativa-a-n-1-posto-di-ricercatore-senior-art-24-co-3-lett-b-l-2402010-settore-con\" rel=\"noreferrer nofollow\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=https://www.unitn.it/en/ateneo/bando-dr-valcomp/59069/valutazione-comparativa-a-n-1-posto-di-ricercatore-senior-art-24-co-3-lett-b-l-2402010-settore-con&amp;source=gmail&amp;ust=1798115539989000&amp;usg=AOvVaw3OmirT6X8yuzajViiq_R6q\">https://www.unitn.it/en/ateneo/bando-dr-valcomp/59069/valutazione-comparativa-a-n-1-posto-di-ricercatore-senior-art-24-co-3-lett-b-l-2402010-settore-con</a><div></div><div><br></div><div><br></div>-- <br><div dir=\"ltr\" class=\"gmail_signature\" data-smartmail=\"gmail_signature\"><div dir=\"ltr\"><div><div dir=\"ltr\"><div><div dir=\"ltr\"><div><div dir=\"ltr\"><div dir=\"ltr\"><div dir=\"ltr\"><div dir=\"ltr\"><font style=\"font-size:12.8px\"><font color=\"#888888\">******************************************</font><br><font color=\"#666666\">Roberto Bottini<br>Associate Professor</font></font><div style=\"font-size:12.8px\"><font color=\"#666666\">CIMeC - Center for Mind/Brain Sciences</font></div><div style=\"font-size:12.8px\"><font color=\"#666666\">University of Trento</font></div><div style=\"font-size:12.8px\"><font color=\"#666666\">Via delle Regole 101</font></div><div style=\"font-size:12.8px\"><font color=\"#666666\">38123, Mattarello (TN)</font></div><div style=\"font-size:12.8px\"><span style=\"font-size:12.8px\"><font color=\"#666666\">Phone: <a href=\"tel:+39%200461%20282778\" value=\"+390461282778\" target=\"_blank\" rel=\"nofollow\">+390461282778</a>   </font></span></div><div style=\"font-size:12.8px\"><br></div><div><span style=\"font-size:12.8px\"><a href=\"http://www.bottinilab.com\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=http://www.bottinilab.com&amp;source=gmail&amp;ust=1798115539989000&amp;usg=AOvVaw236iU6cHs30xKlSo55ARVC\">http://www.bottinilab.com</a></span><br></div><div><font color=\"#888888\"><br></font><font color=\"#888888\" style=\"font-size:12.8px\">******************************************<br></font></div></div></div></div></div></div></div></div></div></div></div></div></div>\r\n",
+     "body_text": "One senior researcher tenure track position in cognitive neuroscience\n(Ricercatore tipo B)\nResearch effort required: the research activity will develop within the\nthemes characterizing the scientific disciplinary sector BIO/09\n(physiology; neurophysiology).\nIn particular, the research will focus on cognitive neuroscience, with\nspecific reference to the methods of neuroimaging/neurophysiology with a\nmultimodal approach.\nThese methods will be applied to the functional exploration of the human\ncentral nervous system, also by means of computational analysis;\nsee\nhttps://www.unitn.it/en/ateneo/bando-dr-valcomp/59069/valutazione-comparativa-a-n-1-posto-di-ricercatore-senior-art-24-co-3-lett-b-l-2402010-settore-con\n\n--\n\n******************************************\nRoberto Bottini\nAssociate Professor\nCIMeC - Center for Mind/Brain Sciences\nUniversity of Trento\nVia delle Regole 101\n38123, Mattarello (TN)\nPhone: +390461282778\n\nhttp://www.bottinilab.com\n\n******************************************"
+    }
+   ]
   },
   {
    "id": "xb2mdLDpZsI",
@@ -350,7 +362,19 @@
    "authors": [
     "Romuald Janik"
    ],
-   "messages": null
+   "messages": [
+    {
+     "id": "W0HMzdINFAAJ",
+     "author": "Romuald Janik",
+     "author_id": "111299831618356278842",
+     "created": "2019-07-31T08:57:57Z",
+     "created_ts": 1564563477,
+     "updated": "2019-08-06T20:59:09Z",
+     "title": "Opening for Group Leader of Bio Data Science group",
+     "body_html": "<div dir=\"ltr\"><div>Dear Colleagues,</div><div><br></div><div><div>Starting from Fall 2019, the Jagiellonian University in Krakow, Poland will host a 4-year interdisciplinary project</div><div><br></div><div>Bio-Inspired Artificial Neural Networks<br></div><div><br></div><div>The\r\n broad aim of the project is to put together Neuroscience and Machine \r\nLearning research and gather insight from the brain analyzed over a wide\r\n range of scales in order to develop novel machine learning \r\narchitectures and algorithms. The project comprises Machine Learning, \r\nCognitive and Physics groups and in addition three new groups will be \r\nformed: a low level neuroscience group, a Bio Data Science group and a \r\nmore technical computer science group.</div><div><br></div><div>We are looking in particular for candidates for a Group Leader of the Bio Data Science group.</div><div><br></div><div>The\r\n main aims of the Bio \r\nData Science group located at the Faculty of Physics is to perform \r\nextensive analyses of massive fMRI data (both in-house and publicly \r\navailable), possibly also of other modalities like diffusive MRI or \r\nMEG/EEG. These analyses will be targeted at i) developing machine \r\nlearning based diagnostic algorithms, ii) extracting insights from data \r\non connectivity/dynamical properties of neuronal networks, iii) \r\ncomparisons with artificial neural networks.</div><div><br></div><div>In addition, \r\nthe group is expected to closely cooperate with the Physics group of the\r\n project on testing physics motivated hypothesis and implementing \r\nmachine learning architectures. Of course, the group is very \r\nmuch welcome to pursue also other goals related to the project &quot;Bio-Inspired Artificial Neural Networks&quot;.<br></div><div><br></div><div>The\r\n Leader of the Bio Data Science group should therefore have expertise in\r\n machine learning as well as experience/knowledge on dealing\r\n with the specific peculiarities of the fMRI datasets like preprocessing\r\n requirements/artifacts as well as general knowledge about other \r\nmodalities.</div><div><br></div><div>The position is for 3 years. Deadline for application is 23rd August. The call with details is on the website <a href=\"http://bionn.matinf.uj.edu.pl/\" target=\"_blank\" rel=\"nofollow\" data-saferedirecturl=\"https://www.google.com/url?hl=en-US&amp;q=http://bionn.matinf.uj.edu.pl/&amp;source=gmail&amp;ust=1798115538715000&amp;usg=AOvVaw2YLfn87rEDAH2r3WT_yesQ\">http://bionn.matinf.uj.edu.pl/</a>.</div><div><br></div><div>If you have any questions feel free to e-mail me (<a href data-email-masked rel=\"nofollow\">EMAIL_REDACTED</a>).</div><div><br></div><div>Best regards,</div><div>Romuald Janik</div><div><br></div></div></div>",
+     "body_text": "Dear Colleagues,\n\nStarting from Fall 2019, the Jagiellonian University in Krakow, Poland will host a 4-year interdisciplinary project\n\nBio-Inspired Artificial Neural Networks\n\nThe\nbroad aim of the project is to put together Neuroscience and Machine\nLearning research and gather insight from the brain analyzed over a wide\nrange of scales in order to develop novel machine learning\narchitectures and algorithms. The project comprises Machine Learning,\nCognitive and Physics groups and in addition three new groups will be\nformed: a low level neuroscience group, a Bio Data Science group and a\nmore technical computer science group.\n\nWe are looking in particular for candidates for a Group Leader of the Bio Data Science group.\n\nThe\nmain aims of the Bio\nData Science group located at the Faculty of Physics is to perform\nextensive analyses of massive fMRI data (both in-house and publicly\navailable), possibly also of other modalities like diffusive MRI or\nMEG/EEG. These analyses will be targeted at i) developing machine\nlearning based diagnostic algorithms, ii) extracting insights from data\non connectivity/dynamical properties of neuronal networks, iii)\ncomparisons with artificial neural networks.\n\nIn addition,\nthe group is expected to closely cooperate with the Physics group of the\nproject on testing physics motivated hypothesis and implementing\nmachine learning architectures. Of course, the group is very\nmuch welcome to pursue also other goals related to the project \"Bio-Inspired Artificial Neural Networks\".\n\nThe\nLeader of the Bio Data Science group should therefore have expertise in\nmachine learning as well as experience/knowledge on dealing\nwith the specific peculiarities of the fMRI datasets like preprocessing\nrequirements/artifacts as well as general knowledge about other\nmodalities.\n\nThe position is for 3 years. Deadline for application is 23rd August. The call with details is on the website http://bionn.matinf.uj.edu.pl/.\n\nIf you have any questions feel free to e-mail me (EMAIL_REDACTED).\n\nBest regards,\nRomuald Janik"
+    }
+   ]
   }
  ]
 }
